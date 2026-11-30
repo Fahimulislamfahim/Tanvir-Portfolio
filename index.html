@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanvir Ahmed — B2B Outbound Systems, Growth &amp; GTM Strategy</title>
+  <meta name="description" content="Tanvir Ahmed — B2B Outbound Architect & Growth Strategist based in Dhaka, Bangladesh. CMO at GiKPiK. Specializing in DFY outbound pipelines, email deliverability, and organic growth." />
+
+  <!-- Editorial & Executive Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400..500,0..1,0" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Configuration: Quiet Luxury / Refined Executive -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            porcelain: '#FAF9F6',
+            ivory: '#FFFFFF',
+            hairline: '#E6E4DD',
+            charcoal: '#18181B',
+            warmSlate: '#52525B',
+            forest: {
+              DEFAULT: '#14362D',
+              hover: '#1D4A3E',
+              tint: '#E8EFEA',
+            },
+            champagne: {
+              DEFAULT: '#A37E49',
+              dark: '#D4B483',
+            },
+            sand: '#F1EFEA',
+            obsidian: {
+              bg: '#111315',
+              card: '#191C1F',
+              border: '#272B30',
+              text: '#F4F4F2',
+              muted: '#A1A1AA',
+              sage: '#7FB3A1',
+              sageTint: '#1C2B27',
+            }
+          },
+          boxShadow: {
+            'm3-rest': '0 1px 2px rgba(24, 24, 27, 0.04), 0 1px 3px rgba(24, 24, 27, 0.03)',
+            'm3-hover': '0 8px 24px -4px rgba(20, 54, 45, 0.08), 0 2px 6px -1px rgba(24, 24, 27, 0.04)',
+            'm3-modal': '0 24px 48px -12px rgba(17, 19, 21, 0.28)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .material-symbols-rounded {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+      user-select: none;
+      vertical-align: middle;
+    }
+    .m3-surface-btn {
+      position: relative;
+      overflow: hidden;
+      transition: background-color 0.2s cubic-bezier(0.2, 0, 0, 1),
+                  border-color 0.2s cubic-bezier(0.2, 0, 0, 1),
+                  transform 0.16s cubic-bezier(0.2, 0, 0, 1),
+                  box-shadow 0.2s cubic-bezier(0.2, 0, 0, 1);
+    }
+    .m3-surface-btn:active { transform: scale(0.985); }
+    .m3-elevated-card {
+      transition: transform 0.25s cubic-bezier(0.2, 0, 0, 1),
+                  box-shadow 0.25s cubic-bezier(0.2, 0, 0, 1),
+                  border-color 0.25s cubic-bezier(0.2, 0, 0, 1);
+    }
+    .m3-elevated-card:hover { transform: translateY(-2px); }
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(163, 126, 73, 0.28); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(163, 126, 73, 0.45); }
+
+    /* Hero photo ring animation */
+    @keyframes gentle-pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(20, 54, 45, 0.15); }
+      50% { box-shadow: 0 0 0 8px rgba(20, 54, 45, 0); }
+    }
+    .photo-ring { animation: gentle-pulse 4s ease-in-out infinite; }
+
+    /* Fade-in-up for sections */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in { animation: fadeInUp 0.65s cubic-bezier(0.2, 0, 0, 1) both; }
+    .fade-delay-1 { animation-delay: 0.1s; }
+    .fade-delay-2 { animation-delay: 0.2s; }
+    .fade-delay-3 { animation-delay: 0.35s; }
+    .fade-delay-4 { animation-delay: 0.5s; }
+  </style>
+</head>
+
+<body class="bg-porcelain text-charcoal dark:bg-obsidian-bg dark:text-obsidian-text font-sans antialiased selection:bg-forest/15 selection:text-forest dark:selection:bg-obsidian-sage/25 dark:selection:text-obsidian-sage transition-colors duration-300">
+
+  <!-- ===================================================================== -->
+  <!-- 1. STICKY NAVIGATION BAR                                              -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 w-full bg-porcelain/90 dark:bg-obsidian-bg/90 backdrop-blur-md border-b border-hairline dark:border-obsidian-border transition-colors duration-300">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+
+      <!-- Personal Monogram & Photo Wordmark -->
+      <a href="#about" class="flex items-center gap-3 group focus:outline-none">
+        <img src="tanvir.jpg" alt="Tanvir Ahmed" class="w-9 h-9 rounded-full object-cover object-top border border-forest/25 dark:border-obsidian-sage/35 shadow-m3-rest group-hover:border-forest dark:group-hover:border-obsidian-sage transition-colors" />
+        <div class="flex flex-col">
+          <span class="font-serif text-xl sm:text-[22px] font-semibold tracking-tight text-charcoal dark:text-obsidian-text leading-none">
+            Tanvir Ahmed
+          </span>
+          <span class="font-mono text-[10px] tracking-[0.14em] uppercase text-warmSlate dark:text-obsidian-muted mt-1">
+            Outbound &amp; Growth
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-7" aria-label="Primary Navigation">
+        <a href="#about" class="text-sm font-medium text-warmSlate hover:text-forest dark:text-obsidian-muted dark:hover:text-obsidian-sage transition-colors">About</a>
+        <a href="#expertise" class="text-sm font-medium text-warmSlate hover:text-forest dark:text-obsidian-muted dark:hover:text-obsidian-sage transition-colors">Expertise</a>
+        <a href="#work" class="text-sm font-medium text-warmSlate hover:text-forest dark:text-obsidian-muted dark:hover:text-obsidian-sage transition-colors">Case Work</a>
+        <a href="#background" class="text-sm font-medium text-warmSlate hover:text-forest dark:text-obsidian-muted dark:hover:text-obsidian-sage transition-colors">Background</a>
+        <a href="#contact" class="text-sm font-medium text-warmSlate hover:text-forest dark:text-obsidian-muted dark:hover:text-obsidian-sage transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <button id="themeToggle" type="button" aria-label="Toggle Theme" class="m3-surface-btn w-9 h-9 rounded-full border border-hairline dark:border-obsidian-border bg-ivory dark:bg-obsidian-card text-warmSlate dark:text-obsidian-muted hover:text-charcoal dark:hover:text-obsidian-text flex items-center justify-center">
+          <span id="themeIcon" class="material-symbols-rounded text-[19px]">dark_mode</span>
+        </button>
+        <a href="#contact" class="m3-surface-btn inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-forest hover:bg-forest-hover dark:bg-obsidian-sage dark:hover:bg-obsidian-sage/90 text-ivory dark:text-obsidian-bg text-xs sm:text-sm font-medium tracking-wide shadow-m3-rest">
+          <span>Inquire</span>
+          <span class="material-symbols-rounded text-[16px]">north_east</span>
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="md:hidden m3-surface-btn w-9 h-9 rounded-full border border-hairline dark:border-obsidian-border bg-ivory dark:bg-obsidian-card text-charcoal dark:text-obsidian-text flex items-center justify-center">
+          <span id="mobileMenuIcon" class="material-symbols-rounded text-[20px]">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileDrawer" class="hidden md:hidden border-t border-hairline dark:border-obsidian-border bg-ivory dark:bg-obsidian-card px-5 py-4 space-y-1.5">
+      <a href="#about" class="mobile-link block py-2 text-sm font-medium text-charcoal dark:text-obsidian-text hover:text-forest dark:hover:text-obsidian-sage">About</a>
+      <a href="#expertise" class="mobile-link block py-2 text-sm font-medium text-charcoal dark:text-obsidian-text hover:text-forest dark:hover:text-obsidian-sage">Expertise</a>
+      <a href="#work" class="mobile-link block py-2 text-sm font-medium text-charcoal dark:text-obsidian-text hover:text-forest dark:hover:text-obsidian-sage">Case Work</a>
+      <a href="#background" class="mobile-link block py-2 text-sm font-medium text-charcoal dark:text-obsidian-text hover:text-forest dark:hover:text-obsidian-sage">Background</a>
+      <a href="#contact" class="mobile-link block py-2 text-sm font-medium text-forest dark:text-obsidian-sage">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================== -->
+    <!-- 2. HERO SECTION WITH PHOTO                                            -->
+    <!-- ===================================================================== -->
+    <section id="about" class="pt-12 pb-16 sm:pt-20 sm:pb-24 border-b border-hairline dark:border-obsidian-border">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+
+        <!-- Two-column hero: text left, photo right -->
+        <div class="flex flex-col lg:flex-row items-start lg:items-center gap-10 lg:gap-16">
+
+          <!-- Left: Text Content -->
+          <div class="flex-1 min-w-0">
+            <!-- Location Eyebrow -->
+            <div class="fade-in inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-sand dark:bg-obsidian-card border border-hairline dark:border-obsidian-border text-xs font-mono text-warmSlate dark:text-obsidian-muted mb-7">
+              <span class="w-1.5 h-1.5 rounded-full bg-champagne dark:bg-champagne-dark"></span>
+              <span>Dhaka, Bangladesh &nbsp;&bull;&nbsp; B2B Outbound Systems &amp; Growth Leadership</span>
+            </div>
+
+            <!-- Name & Tagline -->
+            <div class="max-w-4xl space-y-6">
+              <h1 class="fade-in fade-delay-1 font-serif text-5xl sm:text-6xl lg:text-[4.25rem] font-semibold tracking-tight text-charcoal dark:text-obsidian-text leading-[1.05]">
+                Tanvir Ahmed
+              </h1>
+              <p class="fade-in fade-delay-2 font-serif italic text-2xl sm:text-3xl lg:text-[2.1rem] text-forest dark:text-obsidian-sage leading-[1.3] font-medium">
+                Architecting predictable B2B acquisition pipelines, high-deliverability outbound infrastructure, and disciplined organic growth.
+              </p>
+              <p class="fade-in fade-delay-3 text-base sm:text-[17px] text-warmSlate dark:text-obsidian-muted leading-[1.75] max-w-3xl pt-1">
+                I am a growth-focused marketing practitioner and outbound systems architect with hands-on execution across Done-For-You (DFY) B2B outbound campaigns, Ideal Customer Profile (ICP) architecture, block-Spintax copywriting, DNS/deliverability engineering, and multi-channel organic growth. Alongside serving as Chief Marketing Officer at GiKPiK, I combine system-level campaign execution with analytical research rigor from my undergraduate studies in History at Jahangirnagar University—building durable acquisition pipelines rather than vanity metrics.
+              </p>
+            </div>
+
+            <!-- CTA Row -->
+            <div class="fade-in fade-delay-4 mt-9 flex flex-wrap items-center gap-3 sm:gap-4">
+              <a href="#contact" class="m3-surface-btn inline-flex items-center gap-2 px-6 py-3 rounded-full bg-forest hover:bg-forest-hover dark:bg-obsidian-sage dark:hover:bg-obsidian-sage/90 text-ivory dark:text-obsidian-bg text-sm font-medium shadow-m3-rest">
+                <span>Start a Conversation</span>
+                <span class="material-symbols-rounded text-[18px]">arrow_forward</span>
+              </a>
+              <button type="button" onclick="copyText('tanvir@gikpik.tech', 'Copied email: tanvir@gikpik.tech')" class="m3-surface-btn inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-ivory hover:bg-sand dark:bg-obsidian-card dark:hover:bg-obsidian-border/60 text-charcoal dark:text-obsidian-text border border-hairline dark:border-obsidian-border text-sm font-medium shadow-m3-rest">
+                <span class="material-symbols-rounded text-[17px] text-champagne dark:text-champagne-dark">mail</span>
+                <span class="font-mono text-xs sm:text-sm">tanvir@gikpik.tech</span>
+                <span class="material-symbols-rounded text-[15px] text-warmSlate dark:text-obsidian-muted">content_copy</span>
+              </button>
+              <div class="flex items-center gap-4 sm:ml-2 pt-1 sm:pt-0 text-sm text-warmSlate dark:text-obsidian-muted">
+                <a href="https://linkedin.com/in/z9tanvir" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 hover:text-forest dark:hover:text-obsidian-sage underline underline-offset-4 decoration-hairline dark:decoration-obsidian-border transition-colors">
+                  <span>LinkedIn</span>
+                  <span class="material-symbols-rounded text-[14px]">north_east</span>
+                </a>
+                <span class="text-hairline dark:text-obsidian-border">/</span>
+                <a href="https://wa.me/8801754104790" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 hover:text-forest dark:hover:text-obsidian-sage underline underline-offset-4 decoration-hairline dark:decoration-obsidian-border transition-colors">
+                  <span>WhatsApp</span>
+                  <span class="material-symbols-rounded text-[14px]">north_east</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Professional Photo -->
+          <div class="fade-in fade-delay-2 flex-shrink-0 flex flex-col items-center gap-5">
+            <div class="relative">
+              <!-- Decorative ring -->
+              <div class="absolute -inset-3 rounded-3xl border border-forest/15 dark:border-obsidian-sage/20 rounded-[2rem]"></div>
+              <div class="absolute -inset-1.5 rounded-3xl bg-gradient-to-br from-forest/8 via-transparent to-champagne/10 dark:from-obsidian-sage/10 dark:to-champagne-dark/10 rounded-[1.75rem]"></div>
+              <img
+                src="tanvir.jpg"
+                alt="Tanvir Ahmed — B2B Outbound Architect & CMO at GiKPiK"
+                class="photo-ring relative w-56 h-64 sm:w-64 sm:h-72 lg:w-72 lg:h-80 object-cover object-top rounded-3xl shadow-m3-modal border-2 border-ivory dark:border-obsidian-border"
+              />
+              <!-- Floating credential badge -->
+              <div class="absolute -bottom-4 -right-4 sm:-bottom-5 sm:-right-5 bg-ivory dark:bg-obsidian-card border border-hairline dark:border-obsidian-border rounded-2xl px-3.5 py-2.5 shadow-m3-hover">
+                <div class="font-mono text-[9px] uppercase tracking-widest text-champagne dark:text-champagne-dark">Currently</div>
+                <div class="font-serif text-sm font-semibold text-charcoal dark:text-obsidian-text leading-tight mt-0.5">CMO @ GiKPiK</div>
+              </div>
+              <!-- Marathon badge -->
+              <div class="absolute -top-4 -left-4 sm:-top-5 sm:-left-5 bg-forest dark:bg-obsidian-sage border border-forest/20 rounded-2xl px-3 py-2 shadow-m3-hover">
+                <div class="font-mono text-[9px] uppercase tracking-widest text-ivory/70 dark:text-obsidian-bg/70">Endurance</div>
+                <div class="font-serif text-sm font-semibold text-ivory dark:text-obsidian-bg leading-tight mt-0.5">6 Marathons</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 4-Column Key Highlights Strip -->
+        <div class="mt-14 sm:mt-16 bg-ivory dark:bg-obsidian-card rounded-2xl border border-hairline dark:border-obsidian-border shadow-m3-rest">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-hairline dark:divide-obsidian-border">
+            <div class="p-6 sm:p-7">
+              <div class="font-mono text-[11px] uppercase tracking-[0.12em] text-champagne dark:text-champagne-dark mb-1.5">01 / Acquisition</div>
+              <div class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text">DFY B2B Outbound</div>
+              <p class="text-xs sm:text-sm text-warmSlate dark:text-obsidian-muted mt-1">End-to-End Pipeline Architecture</p>
+            </div>
+            <div class="p-6 sm:p-7">
+              <div class="font-mono text-[11px] uppercase tracking-[0.12em] text-champagne dark:text-champagne-dark mb-1.5">02 / Organic Scale</div>
+              <div class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text">921.29K+ Reach</div>
+              <p class="text-xs sm:text-sm text-warmSlate dark:text-obsidian-muted mt-1">Organic Pinterest Growth Execution</p>
+            </div>
+            <div class="p-6 sm:p-7">
+              <div class="font-mono text-[11px] uppercase tracking-[0.12em] text-champagne dark:text-champagne-dark mb-1.5">03 / Executive Role</div>
+              <div class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text">CMO Leadership</div>
+              <p class="text-xs sm:text-sm text-warmSlate dark:text-obsidian-muted mt-1">Brand, GTM &amp; Growth Strategy (GiKPiK)</p>
+            </div>
+            <div class="p-6 sm:p-7">
+              <div class="font-mono text-[11px] uppercase tracking-[0.12em] text-champagne dark:text-champagne-dark mb-1.5">04 / Temperament</div>
+              <div class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text">6 Marathons</div>
+              <p class="text-xs sm:text-sm text-warmSlate dark:text-obsidian-muted mt-1">Endurance &amp; Long-Term Discipline</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. CORE CAPABILITIES & SYSTEMS                                        -->
+    <!-- ===================================================================== -->
+    <section id="expertise" class="py-16 sm:py-24 border-b border-hairline dark:border-obsidian-border">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+
+        <div class="max-w-2xl mb-12 sm:mb-14">
+          <div class="font-mono text-xs uppercase tracking-[0.14em] text-champagne dark:text-champagne-dark mb-2.5">Core Capabilities &amp; Systems</div>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.6rem] font-semibold text-charcoal dark:text-obsidian-text leading-tight">
+            Disciplined Outbound Engineering &amp; Multi-Channel Growth
+          </h2>
+          <p class="text-sm sm:text-base text-warmSlate dark:text-obsidian-muted mt-3 leading-relaxed">
+            Every engagement is built from the infrastructure layer up—ensuring domain reputation, validated ICP data, and restrained, high-relevance messaging work in concert.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8">
+
+          <!-- Pillar 01 -->
+          <article class="m3-elevated-card bg-ivory dark:bg-obsidian-card rounded-2xl p-7 sm:p-8 border border-hairline dark:border-obsidian-border shadow-m3-rest hover:shadow-m3-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between pb-5 mb-6 border-b border-hairline dark:border-obsidian-border">
+                <span class="font-mono text-xs font-medium text-champagne dark:text-champagne-dark tracking-widest">01</span>
+                <span class="material-symbols-rounded text-forest dark:text-obsidian-sage text-[22px]">hub</span>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text mb-5 leading-snug">Outbound &amp; Pipeline Architecture</h3>
+              <ul class="space-y-4 text-sm text-warmSlate dark:text-obsidian-muted leading-relaxed">
+                <li>
+                  <strong class="font-semibold text-charcoal dark:text-obsidian-text block mb-0.5">End-to-End DFY Campaign Management</strong>
+                  ICP mapping, prospect research, verified list building, multi-step sequencing, A/B copy testing, and active inbox reply management.
+                </li>
+                <li>
+                  <strong class="font-semibold text-charcoal dark:text-obsidian-text block mb-0.5">Precision Outreach Methodology</strong>
+                  Concise initial messaging (under 50 words), prospect-first framing, high relevance without hype, and Instantly-compatible block-Spintax architecture.
+                </li>
+                <li>
+                  <strong class="font-semibold text-charcoal dark:text-obsidian-text block mb-0.5">Lead Sourcing &amp; Verification</strong>
+                  Targeted prospect extraction and data validation using Apollo.io, LinkedIn Sales Navigator, and Reoon Email Verifier.
+                </li>
+              </ul>
+            </div>
+            <div class="mt-7 pt-4 border-t border-hairline dark:border-obsidian-border flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted">ICP Architecture</span>
+              <span class="px-2.5 py-1 rounded-md bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted">Block-Spintax</span>
+              <span class="px-2.5 py-1 rounded-md bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted">&lt;50w Copy</span>
+            </div>
+          </article>
+
+          <!-- Pillar 02 -->
+          <article class="m3-elevated-card bg-ivory dark:bg-obsidian-card rounded-2xl p-7 sm:p-8 border border-hairline dark:border-obsidian-border shadow-m3-rest hover:shadow-m3-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between pb-5 mb-6 border-b border-hairline dark:border-obsidian-border">
+                <span class="font-mono text-xs font-medium text-champagne dark:text-champagne-dark tracking-widest">02</span>
+                <span class="material-symbols-rounded text-forest dark:text-obsidian-sage text-[22px]">verified_user</span>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text mb-5 leading-snug">Deliverability &amp; Technical Infrastructure</h3>
+              <ul class="space-y-4 text-sm text-warmSlate dark:text-obsidian-muted leading-relaxed">
+                <li>
+                  <strong class="font-semibold text-charcoal dark:text-obsidian-text block mb-0.5">Email Infrastructure Setup</strong>
+                  Full mailbox and domain configuration across Google Workspace and Microsoft 365 for isolated, resilient outbound sending.
+                </li>
+                <li>
+                  <strong class="font-semibold text-charcoal dark:text-obsidian-text block mb-0.5">Authentication &amp; Reputation Hygiene</strong>
+                  DNS record setup including SPF, DKIM, DMARC, custom CNAME records (Namecheap, Cloudflare, GoDaddy), structured warmup protocols, and blacklist/RBL monitoring.
+                </li>
+              </ul>
+            </div>
+            <div class="mt-7 pt-4 border-t border-hairline dark:border-obsidian-border flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted">SPF / DKIM / DMARC</span>
+              <span class="px-2.5 py-1 rounded-md bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted">Custom CNAME</span>
+              <span class="px-2.5 py-1 rounded-md bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted">RBL Hygiene</span>
+            </div>
+          </article>
+
+          <!-- Pillar 03 -->
+          <article class="m3-elevated-card bg-ivory dark:bg-obsidian-card rounded-2xl p-7 sm:p-8 border border-hairline dark:border-obsidian-border shadow-m3-rest hover:shadow-m3-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between pb-5 mb-6 border-b border-hairline dark:border-obsidian-border">
+                <span class="font-mono text-xs font-medium text-champagne dark:text-champagne-dark tracking-widest">03</span>
+                <span class="material-symbols-rounded text-forest dark:text-obsidian-sage text-[22px]">insights</span>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text mb-5 leading-snug">Growth, Content &amp; Organic Execution</h3>
+              <ul class="space-y-4 text-sm text-warmSlate dark:text-obsidian-muted leading-relaxed">
+                <li>
+                  <strong class="font-semibold text-charcoal dark:text-obsidian-text block mb-0.5">Social &amp; Organic Growth</strong>
+                  Scaling Pinterest organic reach to 921.29K+ impressions and managing multi-channel social distribution via Aimfox and Publer.
+                </li>
+                <li>
+                  <strong class="font-semibold text-charcoal dark:text-obsidian-text block mb-0.5">AI-Assisted Research &amp; Synthesis</strong>
+                  Market analysis, positioning synthesis, and rapid copy iteration using Claude, Gemini, and NotebookLM.
+                </li>
+              </ul>
+            </div>
+            <div class="mt-7 pt-4 border-t border-hairline dark:border-obsidian-border flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted">Pinterest SEO</span>
+              <span class="px-2.5 py-1 rounded-md bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted">Aimfox &amp; Publer</span>
+              <span class="px-2.5 py-1 rounded-md bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted">AI Synthesis</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. SELECTED WORK & CASE HIGHLIGHTS                                    -->
+    <!-- ===================================================================== -->
+    <section id="work" class="py-16 sm:py-24 border-b border-hairline dark:border-obsidian-border">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div class="max-w-xl">
+            <div class="font-mono text-xs uppercase tracking-[0.14em] text-champagne dark:text-champagne-dark mb-2.5">Selected Work &amp; Case Highlights</div>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.6rem] font-semibold text-charcoal dark:text-obsidian-text leading-tight">Case Studies &amp; Field Execution</h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter Portfolio Cases">
+            <button type="button" data-filter="all" class="filter-pill active m3-surface-btn px-4 py-2 rounded-full text-xs font-medium bg-forest text-ivory dark:bg-obsidian-sage dark:text-obsidian-bg transition-colors">All Work (5)</button>
+            <button type="button" data-filter="outbound" class="filter-pill m3-surface-btn px-4 py-2 rounded-full text-xs font-medium bg-ivory dark:bg-obsidian-card text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border hover:border-forest/40 dark:hover:border-obsidian-sage/40 transition-colors">Outbound Systems</button>
+            <button type="button" data-filter="organic" class="filter-pill m3-surface-btn px-4 py-2 rounded-full text-xs font-medium bg-ivory dark:bg-obsidian-card text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border hover:border-forest/40 dark:hover:border-obsidian-sage/40 transition-colors">Organic Growth</button>
+            <button type="button" data-filter="research" class="filter-pill m3-surface-btn px-4 py-2 rounded-full text-xs font-medium bg-ivory dark:bg-obsidian-card text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border hover:border-forest/40 dark:hover:border-obsidian-sage/40 transition-colors">Field Research</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+
+          <!-- Case 01 -->
+          <article data-category="outbound" onclick="openCaseDialog('case01')" class="case-item m3-elevated-card cursor-pointer group bg-ivory dark:bg-obsidian-card rounded-2xl p-7 sm:p-8 border border-hairline dark:border-obsidian-border shadow-m3-rest hover:shadow-m3-hover hover:border-forest/35 dark:hover:border-obsidian-sage/40 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono text-warmSlate dark:text-obsidian-muted mb-4">
+                <span>CASE 01 &nbsp;&bull;&nbsp; OUTBOUND SYSTEMS</span>
+                <span class="material-symbols-rounded text-[18px] text-warmSlate group-hover:text-forest dark:group-hover:text-obsidian-sage transition-colors">north_east</span>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text group-hover:text-forest dark:group-hover:text-obsidian-sage transition-colors mb-3">
+                Multi-Client Done-For-You (DFY) B2B Outbound Campaigns
+              </h3>
+              <p class="text-sm text-warmSlate dark:text-obsidian-muted leading-relaxed mb-5">
+                Planned, built, and managed end-to-end cold email acquisition systems across multiple B2B clients, handling ICP segmentation, verified lead sourcing, Instantly Spintax sequences, A/B copy testing, and active inbox reply management.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-hairline dark:border-obsidian-border flex items-center justify-between gap-4">
+              <p class="text-xs text-charcoal dark:text-obsidian-text font-medium line-clamp-1">Outcome: Strong positive reply rates &amp; repeatable outbound pipeline</p>
+              <span class="font-mono text-[11px] text-champagne dark:text-champagne-dark shrink-0">Read Brief</span>
+            </div>
+          </article>
+
+          <!-- Case 02 -->
+          <article data-category="outbound" onclick="openCaseDialog('case02')" class="case-item m3-elevated-card cursor-pointer group bg-ivory dark:bg-obsidian-card rounded-2xl p-7 sm:p-8 border border-hairline dark:border-obsidian-border shadow-m3-rest hover:shadow-m3-hover hover:border-forest/35 dark:hover:border-obsidian-sage/40 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono text-warmSlate dark:text-obsidian-muted mb-4">
+                <span>CASE 02 &nbsp;&bull;&nbsp; OUTBOUND SYSTEMS</span>
+                <span class="material-symbols-rounded text-[18px] text-warmSlate group-hover:text-forest dark:group-hover:text-obsidian-sage transition-colors">north_east</span>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text group-hover:text-forest dark:group-hover:text-obsidian-sage transition-colors mb-3">
+                Multi-Segment White-Label Outbound Architecture
+              </h3>
+              <p class="text-sm text-warmSlate dark:text-obsidian-muted leading-relaxed mb-5">
+                Designed structured, multi-segment white-label outbound email sequences using Instantly Spintax architecture tailored to distinct buyer personas and service lines.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-hairline dark:border-obsidian-border flex items-center justify-between gap-4">
+              <p class="text-xs text-charcoal dark:text-obsidian-text font-medium line-clamp-1">Outcome: Scalable relevance without sacrificing inbox placement</p>
+              <span class="font-mono text-[11px] text-champagne dark:text-champagne-dark shrink-0">Read Brief</span>
+            </div>
+          </article>
+
+          <!-- Case 03 -->
+          <article data-category="outbound" onclick="openCaseDialog('case03')" class="case-item m3-elevated-card cursor-pointer group bg-ivory dark:bg-obsidian-card rounded-2xl p-7 sm:p-8 border border-hairline dark:border-obsidian-border shadow-m3-rest hover:shadow-m3-hover hover:border-forest/35 dark:hover:border-obsidian-sage/40 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono text-warmSlate dark:text-obsidian-muted mb-4">
+                <span>CASE 03 &nbsp;&bull;&nbsp; OUTBOUND SYSTEMS</span>
+                <span class="material-symbols-rounded text-[18px] text-warmSlate group-hover:text-forest dark:group-hover:text-obsidian-sage transition-colors">north_east</span>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text group-hover:text-forest dark:group-hover:text-obsidian-sage transition-colors mb-3">
+                International Market Expansion ICP &amp; Lead-Sourcing Systems
+              </h3>
+              <p class="text-sm text-warmSlate dark:text-obsidian-muted leading-relaxed mb-5">
+                Built dual-campaign ICP dossiers and repeatable Apollo.io and LinkedIn Sales Navigator lead-sourcing workflows targeting international (US) B2B market expansion.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-hairline dark:border-obsidian-border flex items-center justify-between gap-4">
+              <p class="text-xs text-charcoal dark:text-obsidian-text font-medium line-clamp-1">Outcome: Verified, high-intent US B2B prospect pipelines</p>
+              <span class="font-mono text-[11px] text-champagne dark:text-champagne-dark shrink-0">Read Brief</span>
+            </div>
+          </article>
+
+          <!-- Case 05 -->
+          <article data-category="research" onclick="openCaseDialog('case05')" class="case-item m3-elevated-card cursor-pointer group bg-ivory dark:bg-obsidian-card rounded-2xl p-7 sm:p-8 border border-hairline dark:border-obsidian-border shadow-m3-rest hover:shadow-m3-hover hover:border-forest/35 dark:hover:border-obsidian-sage/40 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-mono text-warmSlate dark:text-obsidian-muted mb-4">
+                <span>CASE 05 &nbsp;&bull;&nbsp; FIELD RESEARCH</span>
+                <span class="material-symbols-rounded text-[18px] text-warmSlate group-hover:text-forest dark:group-hover:text-obsidian-sage transition-colors">north_east</span>
+              </div>
+              <h3 class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text group-hover:text-forest dark:group-hover:text-obsidian-sage transition-colors mb-3">
+                Field Research &amp; Market Analysis: Sonargaon Artisan Value Chain
+              </h3>
+              <p class="text-sm text-warmSlate dark:text-obsidian-muted leading-relaxed mb-5">
+                Conducted primary field observation and research in Sonargaon and Panam Nagar, examining historical shifts in traditional craft production and identifying modern market-access barriers.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-hairline dark:border-obsidian-border flex items-center justify-between gap-4">
+              <p class="text-xs text-charcoal dark:text-obsidian-text font-medium line-clamp-1">Outcome: Direct-to-Diaspora digital export research framework</p>
+              <span class="font-mono text-[11px] text-champagne dark:text-champagne-dark shrink-0">Read Brief</span>
+            </div>
+          </article>
+
+          <!-- Case 04 — Full Width Feature -->
+          <article data-category="organic" onclick="openCaseDialog('case04')" class="case-item m3-elevated-card cursor-pointer group md:col-span-2 bg-ivory dark:bg-obsidian-card rounded-2xl p-7 sm:p-9 border border-hairline dark:border-obsidian-border shadow-m3-rest hover:shadow-m3-hover hover:border-forest/35 dark:hover:border-obsidian-sage/40">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-warmSlate dark:text-obsidian-muted mb-4">
+              <span>CASE 04 &nbsp;&bull;&nbsp; ORGANIC GROWTH (APR – AUG 2026)</span>
+              <span class="inline-flex items-center gap-1 text-champagne dark:text-champagne-dark group-hover:underline">
+                <span>Inspect Full Case Brief</span>
+                <span class="material-symbols-rounded text-[16px]">north_east</span>
+              </span>
+            </div>
+            <div class="max-w-3xl">
+              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal dark:text-obsidian-text group-hover:text-forest dark:group-hover:text-obsidian-sage transition-colors mb-3">
+                Organic Visual &amp; Audience Growth: Pinterest Campaign (Apr – Aug 2026)
+              </h3>
+              <p class="text-sm sm:text-base text-warmSlate dark:text-obsidian-muted leading-relaxed">
+                Managed end-to-end visual curation, aspect-ratio optimization, keyword SEO, and consistent publishing cadence across a 5-month growth cycle (April 1 – August 31, 2026).
+              </p>
+            </div>
+            <div class="mt-7 pt-6 border-t border-hairline dark:border-obsidian-border grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-5">
+              <div><div class="font-mono text-lg sm:text-xl font-medium text-forest dark:text-obsidian-sage">921.29K</div><div class="text-xs text-warmSlate dark:text-obsidian-muted mt-0.5">Impressions</div></div>
+              <div><div class="font-mono text-lg sm:text-xl font-medium text-charcoal dark:text-obsidian-text">218.26K</div><div class="text-xs text-warmSlate dark:text-obsidian-muted mt-0.5">Total Audience</div></div>
+              <div><div class="font-mono text-lg sm:text-xl font-medium text-charcoal dark:text-obsidian-text">15.39K</div><div class="text-xs text-warmSlate dark:text-obsidian-muted mt-0.5">Engagements</div></div>
+              <div><div class="font-mono text-lg sm:text-xl font-medium text-charcoal dark:text-obsidian-text">8.2K</div><div class="text-xs text-warmSlate dark:text-obsidian-muted mt-0.5">Engaged Audience</div></div>
+              <div><div class="font-mono text-lg sm:text-xl font-medium text-champagne dark:text-champagne-dark">3.55K</div><div class="text-xs text-warmSlate dark:text-obsidian-muted mt-0.5">Pin Saves</div></div>
+              <div><div class="font-mono text-lg sm:text-xl font-medium text-charcoal dark:text-obsidian-text">132</div><div class="text-xs text-warmSlate dark:text-obsidian-muted mt-0.5">Outbound Clicks</div></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. BACKGROUND & EXPERIENCE                                            -->
+    <!-- ===================================================================== -->
+    <section id="background" class="py-16 sm:py-24 border-b border-hairline dark:border-obsidian-border">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14">
+
+          <!-- Left 7 Columns: Experience Timeline -->
+          <div class="lg:col-span-7">
+            <div class="mb-10">
+              <div class="font-mono text-xs uppercase tracking-[0.14em] text-champagne dark:text-champagne-dark mb-2.5">Experience &amp; Leadership</div>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal dark:text-obsidian-text">Practice &amp; Executive Roles</h2>
+            </div>
+
+            <div class="space-y-8 border-l border-hairline dark:border-obsidian-border pl-6 sm:pl-8 ml-2">
+
+              <div class="relative">
+                <span class="absolute -left-[29px] sm:-left-[37px] top-1.5 w-2.5 h-2.5 rounded-full bg-forest dark:bg-obsidian-sage ring-4 ring-porcelain dark:ring-obsidian-bg"></span>
+                <div class="font-mono text-xs text-champagne dark:text-champagne-dark mb-1">Full-Time Outbound Operations</div>
+                <h3 class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text">B2B Outbound &amp; Growth Specialist (DFY Client Campaigns)</h3>
+                <p class="text-sm text-warmSlate dark:text-obsidian-muted mt-2.5 leading-relaxed">
+                  Managed full-cycle Done-For-You cold email campaigns for B2B clients, covering ICP targeting, verified lead list architecture, copy testing, inbox reply handling, and organic social growth.
+                </p>
+              </div>
+
+              <div class="relative">
+                <span class="absolute -left-[29px] sm:-left-[37px] top-1.5 w-2.5 h-2.5 rounded-full bg-forest dark:bg-obsidian-sage ring-4 ring-porcelain dark:ring-obsidian-bg"></span>
+                <div class="font-mono text-xs text-champagne dark:text-champagne-dark mb-1">Current (Pre-Launch) &nbsp;&bull;&nbsp; Dhaka, Bangladesh</div>
+                <h3 class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text">Chief Marketing Officer (CMO) — GiKPiK <span class="text-base font-normal text-warmSlate dark:text-obsidian-muted">(GiKPiK.tech)</span></h3>
+                <p class="text-sm text-warmSlate dark:text-obsidian-muted mt-2.5 leading-relaxed">
+                  Leading marketing, brand positioning, and go-to-market strategy for a Dhaka-based software, web/mobile app, e-commerce, and AI/automation company ahead of full operational rollout.
+                </p>
+              </div>
+
+              <div class="relative">
+                <span class="absolute -left-[29px] sm:-left-[37px] top-1.5 w-2.5 h-2.5 rounded-full bg-champagne dark:bg-champagne-dark ring-4 ring-porcelain dark:ring-obsidian-bg"></span>
+                <div class="font-mono text-xs text-champagne dark:text-champagne-dark mb-1">Up to Present</div>
+                <h3 class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text">Independent Outbound Marketing Consultant</h3>
+                <p class="text-sm text-warmSlate dark:text-obsidian-muted mt-2.5 leading-relaxed">
+                  Advising early-stage and growth-phase B2B companies on outbound program architecture, cold email infrastructure, deliverability, and ICP-led messaging strategy.
+                </p>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Right 5 Columns: Academic & Personal -->
+          <div class="lg:col-span-5 space-y-8">
+
+            <!-- Academic -->
+            <div class="bg-ivory dark:bg-obsidian-card rounded-2xl p-6 sm:p-7 border border-hairline dark:border-obsidian-border shadow-m3-rest">
+              <div class="font-mono text-xs uppercase tracking-[0.14em] text-champagne dark:text-champagne-dark mb-4">Academic Background</div>
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-forest-tint dark:bg-obsidian-sageTint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-rounded text-forest dark:text-obsidian-sage text-[20px]">school</span>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-charcoal dark:text-obsidian-text">B.A. (Hons) in History</h3>
+                  <p class="text-sm text-warmSlate dark:text-obsidian-muted mt-1">Jahangirnagar University, Dhaka, Bangladesh</p>
+                  <p class="text-xs text-warmSlate dark:text-obsidian-muted mt-2 leading-relaxed">Analytical research rigor applied to market analysis, field observation, and primary data synthesis in a commercial context.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Photo spotlight card -->
+            <div class="bg-ivory dark:bg-obsidian-card rounded-2xl p-6 sm:p-7 border border-hairline dark:border-obsidian-border shadow-m3-rest overflow-hidden relative">
+              <div class="font-mono text-xs uppercase tracking-[0.14em] text-champagne dark:text-champagne-dark mb-4">Personal Discipline</div>
+              <div class="flex items-start gap-4">
+                <img src="tanvir.jpg" alt="Tanvir Ahmed" class="w-16 h-16 rounded-xl object-cover object-top border border-hairline dark:border-obsidian-border shrink-0" />
+                <div>
+                  <h3 class="font-serif text-xl font-semibold text-charcoal dark:text-obsidian-text">Marathon Runner</h3>
+                  <p class="text-sm text-warmSlate dark:text-obsidian-muted mt-1">6 marathons completed — a consistent metaphor for how I approach professional challenges: pacing, endurance, and long-term compounding over short-term spikes.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Toolstack -->
+            <div class="bg-ivory dark:bg-obsidian-card rounded-2xl p-6 sm:p-7 border border-hairline dark:border-obsidian-border shadow-m3-rest">
+              <div class="font-mono text-xs uppercase tracking-[0.14em] text-champagne dark:text-champagne-dark mb-4">Tool Stack</div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1.5 rounded-lg bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border">Instantly.ai</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border">Apollo.io</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border">LinkedIn Sales Nav</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border">Reoon Verifier</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border">Google Workspace</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border">Microsoft 365</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border">Publer</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border">Aimfox</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border">Claude / Gemini</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border">NotebookLM</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border">Cloudflare DNS</span>
+                <span class="px-2.5 py-1.5 rounded-lg bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border">Namecheap</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. CONTACT SECTION                                                    -->
+    <!-- ===================================================================== -->
+    <section id="contact" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+
+        <div class="grid grid-cols-1 lg:grid-cols-[5fr_7fr] gap-10 lg:gap-14">
+
+          <!-- Left: Contact Details with Photo -->
+          <div class="space-y-8">
+            <div>
+              <div class="font-mono text-xs uppercase tracking-[0.14em] text-champagne dark:text-champagne-dark mb-2.5">Get in Touch</div>
+              <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal dark:text-obsidian-text leading-tight">Let's Build Something Durable</h2>
+              <p class="text-sm sm:text-base text-warmSlate dark:text-obsidian-muted mt-3 leading-relaxed">
+                Whether you need a full DFY outbound pipeline, a deliverability audit, or a GTM growth strategy—I'd welcome a direct conversation.
+              </p>
+            </div>
+
+            <!-- Photo + Quote card -->
+            <div class="bg-ivory dark:bg-obsidian-card rounded-2xl p-5 border border-hairline dark:border-obsidian-border shadow-m3-rest flex items-start gap-4">
+              <img src="tanvir.jpg" alt="Tanvir Ahmed" class="w-14 h-14 rounded-xl object-cover object-top border border-hairline dark:border-obsidian-border shrink-0" />
+              <div>
+                <p class="text-sm text-charcoal dark:text-obsidian-text leading-relaxed italic font-serif">"I build systems that compound. If you're looking for someone who treats outbound as infrastructure—not a blast—let's talk."</p>
+                <div class="mt-2 font-mono text-[11px] text-warmSlate dark:text-obsidian-muted">— Tanvir Ahmed, CMO at GiKPiK</div>
+              </div>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="space-y-4 pt-2 border-t border-hairline dark:border-obsidian-border">
+              <div class="flex items-center justify-between gap-3 pt-2">
+                <div>
+                  <div class="font-mono text-[10px] uppercase tracking-wider text-warmSlate dark:text-obsidian-muted">Email</div>
+                  <a href="mailto:tanvir@gikpik.tech" class="text-sm font-medium text-charcoal dark:text-obsidian-text hover:text-forest dark:hover:text-obsidian-sage transition-colors">tanvir@gikpik.tech</a>
+                </div>
+                <button type="button" onclick="copyText('tanvir@gikpik.tech', 'Copied email: tanvir@gikpik.tech')" class="m3-surface-btn px-3 py-1.5 rounded-full border border-hairline dark:border-obsidian-border text-xs font-mono text-warmSlate dark:text-obsidian-muted hover:text-charcoal dark:hover:text-obsidian-text">Copy</button>
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <div>
+                  <div class="font-mono text-[10px] uppercase tracking-wider text-warmSlate dark:text-obsidian-muted">WhatsApp</div>
+                  <a href="https://wa.me/8801754104790" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-charcoal dark:text-obsidian-text hover:text-forest dark:hover:text-obsidian-sage transition-colors">01754104790</a>
+                </div>
+                <button type="button" onclick="copyText('01754104790', 'Copied WhatsApp: 01754104790')" class="m3-surface-btn px-3 py-1.5 rounded-full border border-hairline dark:border-obsidian-border text-xs font-mono text-warmSlate dark:text-obsidian-muted hover:text-charcoal dark:hover:text-obsidian-text">Copy</button>
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <div>
+                  <div class="font-mono text-[10px] uppercase tracking-wider text-warmSlate dark:text-obsidian-muted">LinkedIn</div>
+                  <a href="https://linkedin.com/in/z9tanvir" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-charcoal dark:text-obsidian-text hover:text-forest dark:hover:text-obsidian-sage transition-colors">linkedin.com/in/z9tanvir</a>
+                </div>
+                <a href="https://linkedin.com/in/z9tanvir" target="_blank" rel="noopener noreferrer" class="material-symbols-rounded text-[18px] text-warmSlate dark:text-obsidian-muted hover:text-forest dark:hover:text-obsidian-sage">north_east</a>
+              </div>
+              <div>
+                <div class="font-mono text-[10px] uppercase tracking-wider text-warmSlate dark:text-obsidian-muted">Location</div>
+                <div class="text-sm font-medium text-charcoal dark:text-obsidian-text">Dhaka, Bangladesh</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Inquiry Composer -->
+          <div class="bg-porcelain dark:bg-obsidian-bg rounded-2xl p-6 sm:p-8 border border-hairline dark:border-obsidian-border">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="font-serif text-2xl font-semibold text-charcoal dark:text-obsidian-text">Compose Note</h3>
+              <span class="font-mono text-[11px] text-warmSlate dark:text-obsidian-muted">Direct Dispatch</span>
+            </div>
+            <form class="space-y-4" onsubmit="return false;">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="senderName" class="block font-mono text-[11px] uppercase tracking-wider text-warmSlate dark:text-obsidian-muted mb-1.5">Your Name</label>
+                  <input id="senderName" type="text" placeholder="e.g., David Thorne" class="w-full px-4 py-3 rounded-xl bg-ivory dark:bg-obsidian-card border border-hairline dark:border-obsidian-border text-sm text-charcoal dark:text-obsidian-text placeholder:text-warmSlate/50 focus:outline-none focus:border-forest dark:focus:border-obsidian-sage transition-colors" />
+                </div>
+                <div>
+                  <label for="inquiryTopic" class="block font-mono text-[11px] uppercase tracking-wider text-warmSlate dark:text-obsidian-muted mb-1.5">Topic</label>
+                  <select id="inquiryTopic" class="w-full px-4 py-3 rounded-xl bg-ivory dark:bg-obsidian-card border border-hairline dark:border-obsidian-border text-sm text-charcoal dark:text-obsidian-text focus:outline-none focus:border-forest dark:focus:border-obsidian-sage transition-colors">
+                    <option value="DFY B2B Outbound Pipeline">DFY B2B Outbound Pipeline</option>
+                    <option value="Deliverability &amp; DNS Infrastructure Audit">Deliverability &amp; DNS Infrastructure Audit</option>
+                    <option value="GTM &amp; Growth Advisory">GTM &amp; Growth Advisory</option>
+                    <option value="Organic Visual &amp; Pinterest Growth">Organic Visual &amp; Pinterest Growth</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label for="inquiryBody" class="block font-mono text-[11px] uppercase tracking-wider text-warmSlate dark:text-obsidian-muted mb-1.5">Context</label>
+                <textarea id="inquiryBody" rows="4" placeholder="Briefly outline your target market, outbound goals, or timeline..." class="w-full px-4 py-3 rounded-xl bg-ivory dark:bg-obsidian-card border border-hairline dark:border-obsidian-border text-sm text-charcoal dark:text-obsidian-text placeholder:text-warmSlate/50 focus:outline-none focus:border-forest dark:focus:border-obsidian-sage transition-colors"></textarea>
+              </div>
+              <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <button type="button" onclick="dispatchMessage('email')" class="m3-surface-btn flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-forest hover:bg-forest-hover dark:bg-obsidian-sage dark:hover:bg-obsidian-sage/90 text-ivory dark:text-obsidian-bg text-sm font-medium shadow-m3-rest">
+                  <span class="material-symbols-rounded text-[18px]">mail</span>
+                  <span>Send via Email</span>
+                </button>
+                <button type="button" onclick="dispatchMessage('whatsapp')" class="m3-surface-btn flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-ivory hover:bg-sand dark:bg-obsidian-card dark:hover:bg-obsidian-border/60 text-charcoal dark:text-obsidian-text border border-hairline dark:border-obsidian-border text-sm font-medium">
+                  <span class="material-symbols-rounded text-[18px] text-champagne dark:text-champagne-dark">chat</span>
+                  <span>Message on WhatsApp</span>
+                </button>
+                <button type="button" onclick="dispatchMessage('copy')" aria-label="Copy Drafted Note" class="m3-surface-btn inline-flex items-center justify-center px-4 py-3 rounded-full bg-ivory hover:bg-sand dark:bg-obsidian-card dark:hover:bg-obsidian-border/60 text-warmSlate dark:text-obsidian-muted border border-hairline dark:border-obsidian-border text-xs font-mono">Copy Note</button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                 -->
+  <!-- ===================================================================== -->
+  <footer class="border-t border-hairline dark:border-obsidian-border py-8">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-warmSlate dark:text-obsidian-muted">
+      <div class="flex items-center gap-3">
+        <img src="tanvir.jpg" alt="Tanvir Ahmed" class="w-7 h-7 rounded-full object-cover object-top border border-hairline dark:border-obsidian-border" />
+        <span class="font-serif text-base font-semibold text-charcoal dark:text-obsidian-text">Tanvir Ahmed</span>
+      </div>
+      <div class="font-mono text-[11px]">Dhaka, Bangladesh &nbsp;&bull;&nbsp; B2B Outbound Systems, Growth &amp; GTM Strategy</div>
+      <div class="font-mono text-[10px]">&copy; 2026 Tanvir Ahmed. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- CASE STUDY DIALOG                                                      -->
+  <!-- ===================================================================== -->
+  <div id="caseDialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-charcoal/50 dark:bg-black/70 backdrop-blur-sm">
+    <div class="bg-ivory dark:bg-obsidian-card w-full max-w-2xl rounded-3xl border border-hairline dark:border-obsidian-border shadow-m3-modal overflow-hidden">
+      <div class="px-6 sm:px-8 py-5 border-b border-hairline dark:border-obsidian-border flex items-center justify-between gap-4">
+        <span id="dialogCategory" class="font-mono text-xs uppercase tracking-[0.12em] text-champagne dark:text-champagne-dark">CASE BRIEF</span>
+        <button type="button" onclick="closeCaseDialog()" aria-label="Close" class="m3-surface-btn w-8 h-8 rounded-full border border-hairline dark:border-obsidian-border flex items-center justify-center text-warmSlate dark:text-obsidian-muted hover:text-charcoal dark:hover:text-obsidian-text">
+          <span class="material-symbols-rounded text-[18px]">close</span>
+        </button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-6 max-h-[75vh] overflow-y-auto">
+        <h3 id="dialogTitle" class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal dark:text-obsidian-text leading-snug">Case Title</h3>
+        <div class="space-y-2">
+          <div class="font-mono text-[11px] uppercase tracking-wider text-warmSlate dark:text-obsidian-muted">Context &amp; Strategic Focus</div>
+          <p id="dialogFocus" class="text-sm sm:text-base text-charcoal dark:text-obsidian-text leading-relaxed">Focus details...</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-forest-tint/60 dark:bg-obsidian-sageTint border border-forest/15 dark:border-obsidian-sage/25 space-y-2">
+          <div class="font-mono text-[11px] uppercase tracking-wider text-forest dark:text-obsidian-sage">Measured Outcome</div>
+          <p id="dialogOutcome" class="text-sm sm:text-base text-charcoal dark:text-obsidian-text leading-relaxed">Outcome details...</p>
+        </div>
+        <div id="dialogStatsWrapper" class="hidden space-y-2.5">
+          <div class="font-mono text-[11px] uppercase tracking-wider text-warmSlate dark:text-obsidian-muted">5-Month Cycle Metrics (Apr 1 – Aug 31, 2026)</div>
+          <div id="dialogStatsGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-3"></div>
+        </div>
+        <div class="pt-1 flex flex-wrap gap-2" id="dialogTags"></div>
+      </div>
+      <div class="px-6 sm:px-8 py-4 border-t border-hairline dark:border-obsidian-border bg-porcelain dark:bg-obsidian-bg flex items-center justify-end gap-3">
+        <button type="button" onclick="closeCaseDialog()" class="m3-surface-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium text-warmSlate dark:text-obsidian-muted hover:text-charcoal dark:hover:text-obsidian-text">Close</button>
+        <a href="#contact" onclick="closeCaseDialog()" class="m3-surface-btn inline-flex items-center gap-1.5 px-5 py-2 rounded-full bg-forest dark:bg-obsidian-sage text-ivory dark:text-obsidian-bg text-xs sm:text-sm font-medium">
+          <span>Discuss Similar Scope</span>
+          <span class="material-symbols-rounded text-[16px]">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Snackbar -->
+  <div id="snackbar" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-200">
+    <div class="flex items-center gap-2.5 px-5 py-3 rounded-full bg-charcoal dark:bg-obsidian-text text-ivory dark:text-obsidian-bg shadow-m3-modal text-xs sm:text-sm font-medium">
+      <span class="material-symbols-rounded text-[18px] text-champagne-dark dark:text-forest">check_circle</span>
+      <span id="snackbarMsg">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT                                                             -->
+  <!-- ===================================================================== -->
+  <script>
+    // Case Study Data
+    const portfolioCases = {
+      case01: {
+        category: 'CASE 01 • OUTBOUND SYSTEMS',
+        title: 'Multi-Client Done-For-You (DFY) B2B Outbound Campaigns',
+        focus: 'Planned, built, and managed end-to-end cold email acquisition systems across multiple B2B clients, handling ICP segmentation, verified lead sourcing, Instantly Spintax sequences, A/B copy testing, and active inbox reply management.',
+        outcome: 'Consistently delivered strong positive reply rates, qualified sales conversations, and repeatable outbound pipeline across diverse B2B verticals.',
+        tags: ['Instantly.ai', 'ICP Segmentation', 'Block-Spintax', 'A/B Copy Testing', 'Active Inbox Management'],
+        stats: null
+      },
+      case02: {
+        category: 'CASE 02 • OUTBOUND SYSTEMS',
+        title: 'Multi-Segment White-Label Outbound Architecture',
+        focus: 'Designed structured, multi-segment white-label outbound email sequences using Instantly Spintax architecture tailored to distinct buyer personas and service lines.',
+        outcome: 'Enabled scalable, high-relevance outreach across multiple target segments without sacrificing message personalization or inbox placement.',
+        tags: ['White-Label Architecture', 'Instantly Spintax', 'Persona Framing', 'Inbox Placement'],
+        stats: null
+      },
+      case03: {
+        category: 'CASE 03 • OUTBOUND SYSTEMS',
+        title: 'International Market Expansion ICP & Lead-Sourcing Systems',
+        focus: 'Built dual-campaign ICP dossiers and repeatable Apollo.io and LinkedIn Sales Navigator lead-sourcing workflows targeting international (US) B2B market expansion.',
+        outcome: 'Established clean, verified, high-intent prospect pipelines aligned with targeted outbound messaging.',
+        tags: ['US B2B Expansion', 'Apollo.io', 'LinkedIn Sales Navigator', 'ICP Dossiers', 'Reoon Verification'],
+        stats: null
+      },
+      case04: {
+        category: 'CASE 04 • ORGANIC GROWTH (APR – AUG 2026)',
+        title: 'Organic Visual & Audience Growth: Pinterest Campaign (Apr – Aug 2026)',
+        focus: 'Managed end-to-end visual curation, aspect-ratio optimization, keyword SEO, and consistent publishing cadence across a 5-month growth cycle (April 1 – August 31, 2026).',
+        outcome: 'Generated 921.29K impressions, 218.26K total audience, 15.39K engagements, 8.2K engaged audience, 3.55K saves, and 132 outbound clicks.',
+        tags: ['Pinterest SEO', 'Visual Curation', 'Aspect-Ratio Optimization', 'Organic Cadence'],
+        stats: [
+          { label: 'Impressions', value: '921.29K' },
+          { label: 'Total Audience', value: '218.26K' },
+          { label: 'Engagements', value: '15.39K' },
+          { label: 'Engaged Audience', value: '8.2K' },
+          { label: 'Pin Saves', value: '3.55K' },
+          { label: 'Outbound Clicks', value: '132' }
+        ]
+      },
+      case05: {
+        category: 'CASE 05 • FIELD RESEARCH',
+        title: 'Field Research & Market Analysis: Sonargaon Artisan Value Chain',
+        focus: 'Conducted primary field observation and research in Sonargaon and Panam Nagar, examining historical shifts in traditional craft production and identifying modern market-access barriers.',
+        outcome: 'Synthesized historical and economic findings into a structured research report proposing a Direct-to-Diaspora digital export framework.',
+        tags: ['Primary Field Observation', 'Sonargaon & Panam Nagar', 'Value Chain Analysis', 'Direct-to-Diaspora Export'],
+        stats: null
+      }
+    };
+
+    // Theme
+    const rootEl = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+
+    function setTheme(mode) {
+      if (mode === 'dark') {
+        rootEl.classList.add('dark');
+        themeIcon.textContent = 'light_mode';
+      } else {
+        rootEl.classList.remove('dark');
+        themeIcon.textContent = 'dark_mode';
+      }
+    }
+
+    try {
+      const stored = localStorage.getItem('tanvir_theme');
+      if (stored === 'dark') setTheme('dark');
+    } catch (e) {}
+
+    themeToggle.addEventListener('click', () => {
+      const next = rootEl.classList.contains('dark') ? 'light' : 'dark';
+      setTheme(next);
+      try { localStorage.setItem('tanvir_theme', next); } catch (e) {}
+    });
+
+    // Mobile Drawer
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const mobileMenuIcon = document.getElementById('mobileMenuIcon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const hidden = mobileDrawer.classList.contains('hidden');
+      mobileDrawer.classList.toggle('hidden');
+      mobileMenuIcon.textContent = hidden ? 'close' : 'menu';
+    });
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.add('hidden');
+        mobileMenuIcon.textContent = 'menu';
+      });
+    });
+
+    // Filter Pills
+    const filterPills = document.querySelectorAll('.filter-pill');
+    const caseItems = document.querySelectorAll('.case-item');
+
+    filterPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        const target = pill.getAttribute('data-filter');
+        filterPills.forEach(p => {
+          p.classList.remove('active', 'bg-forest', 'text-ivory', 'dark:bg-obsidian-sage', 'dark:text-obsidian-bg');
+          p.classList.add('bg-ivory', 'dark:bg-obsidian-card', 'text-warmSlate', 'dark:text-obsidian-muted', 'border', 'border-hairline', 'dark:border-obsidian-border');
+        });
+        pill.classList.add('active', 'bg-forest', 'text-ivory', 'dark:bg-obsidian-sage', 'dark:text-obsidian-bg');
+        pill.classList.remove('bg-ivory', 'dark:bg-obsidian-card', 'text-warmSlate', 'dark:text-obsidian-muted', 'border', 'border-hairline', 'dark:border-obsidian-border');
+        caseItems.forEach(card => {
+          card.classList.toggle('hidden', target !== 'all' && card.getAttribute('data-category') !== target);
+        });
+      });
+    });
+
+    // Case Dialog
+    const caseDialog = document.getElementById('caseDialog');
+
+    function openCaseDialog(id) {
+      const entry = portfolioCases[id];
+      if (!entry) return;
+      document.getElementById('dialogCategory').textContent = entry.category;
+      document.getElementById('dialogTitle').textContent = entry.title;
+      document.getElementById('dialogFocus').textContent = entry.focus;
+      document.getElementById('dialogOutcome').textContent = entry.outcome;
+
+      const statsWrapper = document.getElementById('dialogStatsWrapper');
+      const statsGrid = document.getElementById('dialogStatsGrid');
+      statsGrid.innerHTML = '';
+
+      if (entry.stats && entry.stats.length) {
+        statsWrapper.classList.remove('hidden');
+        entry.stats.forEach(s => {
+          const box = document.createElement('div');
+          box.className = 'p-3 rounded-xl bg-porcelain dark:bg-obsidian-bg border border-hairline dark:border-obsidian-border';
+          box.innerHTML = `<div class="font-mono text-base font-medium text-forest dark:text-obsidian-sage">${s.value}</div><div class="text-[11px] text-warmSlate dark:text-obsidian-muted mt-0.5">${s.label}</div>`;
+          statsGrid.appendChild(box);
+        });
+      } else {
+        statsWrapper.classList.add('hidden');
+      }
+
+      const tagsEl = document.getElementById('dialogTags');
+      tagsEl.innerHTML = '';
+      entry.tags.forEach(tag => {
+        const span = document.createElement('span');
+        span.className = 'px-2.5 py-1 rounded-md bg-sand dark:bg-obsidian-bg font-mono text-[11px] text-warmSlate dark:text-obsidian-muted';
+        span.textContent = tag;
+        tagsEl.appendChild(span);
+      });
+
+      caseDialog.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCaseDialog() {
+      caseDialog.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    caseDialog.addEventListener('click', e => { if (e.target === caseDialog) closeCaseDialog(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !caseDialog.classList.contains('hidden')) closeCaseDialog(); });
+
+    // Snackbar & Clipboard
+    let toastTimer;
+    function notify(text) {
+      const bar = document.getElementById('snackbar');
+      const msg = document.getElementById('snackbarMsg');
+      msg.textContent = text;
+      bar.classList.remove('opacity-0', 'translate-y-3');
+      bar.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        bar.classList.add('opacity-0', 'translate-y-3');
+        bar.classList.remove('opacity-100', 'translate-y-0');
+      }, 2600);
+    }
+
+    function copyText(value, feedback) {
+      try {
+        navigator.clipboard.writeText(value).then(() => notify(feedback || 'Copied to clipboard')).catch(() => {
+          const el = document.createElement('textarea');
+          el.value = value;
+          el.style.cssText = 'position:fixed;opacity:0';
+          document.body.appendChild(el);
+          el.select();
+          document.execCommand('copy');
+          document.body.removeChild(el);
+          notify(feedback || 'Copied to clipboard');
+        });
+      } catch (err) { notify('Unable to copy automatically'); }
+    }
+
+    function dispatchMessage(mode) {
+      const name = document.getElementById('senderName').value.trim() || 'Prospective Client';
+      const topic = document.getElementById('inquiryTopic').value;
+      const body = document.getElementById('inquiryBody').value.trim() || 'Hello Tanvir, I would like to discuss a potential engagement.';
+      const formatted = `Hello Tanvir,\n\nName: ${name}\nTopic: ${topic}\n\n${body}`;
+
+      if (mode === 'email') {
+        const subject = encodeURIComponent(`${topic} — ${name}`);
+        const mailBody = encodeURIComponent(formatted);
+        window.location.href = `mailto:tanvir@gikpik.tech?subject=${subject}&body=${mailBody}`;
+        notify('Opening email client...');
+      } else if (mode === 'whatsapp') {
+        window.open(`https://wa.me/8801754104790?text=${encodeURIComponent(formatted)}`, '_blank', 'noopener,noreferrer');
+        notify('Opening WhatsApp...');
+      } else if (mode === 'copy') {
+        copyText(formatted, 'Drafted note copied to clipboard');
+      }
+    }
+
+    // Scroll-triggered fade-in for sections below the fold
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('fade-in'); obs.unobserve(e.target); } });
+      }, { threshold: 0.1 });
+      document.querySelectorAll('section:not(#about) article, section:not(#about) .m3-elevated-card').forEach(el => {
+        el.style.opacity = '0';
+        obs.observe(el);
+      });
+    }
+  </script>
+</body>
+</html>
